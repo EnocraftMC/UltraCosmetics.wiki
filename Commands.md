@@ -26,7 +26,7 @@
 
 **`toggle <player> <type> <cosmetic>`** - Toggles a cosmetic on a player.
 
-**`treasure <player> <x> <y> <z> <world>`** - Starts Treasure Chest.
+**`treasure <player> <x> <y> <z> <world>`** - Opens a treasure chest at the specified location for the player.
 
 <br></br>
 ### UltraCosmeticsShowcase commands (`/ucs` in-game): 

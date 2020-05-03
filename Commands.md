@@ -31,7 +31,9 @@
 <br></br>
 ### UltraCosmeticsShowcase commands (`/ucs` in-game): 
 ***
-#### _Note: the following commands depend on NPCs from the citizens plugin https://github.com/CitizensDev/Citizens2._
+#### _Note: the following commands depend on NPCs from the citizens plugin https://github.com/CitizensDev/Citizens2._ 
+_**"Selected" NPCs refers to NPCs selected with the Citizens `/npc sel` command.**_
+
 **`help`** - Displays the help message for all ultracosmeticsshowcase commands.
 
 **`clear [type] [npc id]`** - Clears a cosmetic type from an NPC. If no NPC specified, uses the currently "selected" NPC.
@@ -39,8 +41,6 @@
 **`renamepet [pet type] [new name] [npc id]`** - Rename/Clear an NPC's pet as described in `/uc renamepet` above.
 
 **`toggle <type> <cosmetic> [npc id]`** - Toggles a cosmetic on an NPC.
-
-#### _Note: "selected" NPCs refers to NPCs selected with the Citizens `/npc sel` command._
 
 
 <br></br>

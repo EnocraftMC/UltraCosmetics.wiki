@@ -23,3 +23,13 @@ This is meant to be executed by an admin or command sign, NOT meant to players t
 > ultracosmetics.aliases.renamepet<br></br>
 > ultracosmetics.aliases.morphs<br></br>
 > ultracosmetics.aliases.buykey<br></br>
+***
+#### The following permissions outline access to the various new cosmetics:
+> ultracosmetics.particleeffects.angelhalo<br></br>
+> ultracosmetics.particleeffects.gardennymph<br></br>
+> ultracosmetics.particleeffects.rainbowbubbles<br></br>
+> ultracosmetics.particleeffects.lavacloud<br></br>
+> ultracosmetics.particleeffects.moltenwalk<br></br>
+> ultracosmetics.particleeffects.swampmonster<br></br>
+> ultracosmetics.particleeffects.AFK<br></br>
+> ultracosmetics.particleeffects.wounded

@@ -10,7 +10,7 @@
 ***
 **`help`** - Displays the help message for all ultracosmetics commands.
 
-**`clear <player> [type]`** - Clears a cosmetic type from a player.
+**`clear <player> [type]`** - Clears a cosmetic type from a player. If no type specified, clears all cosmetics.
 
 **`demo <type> <cosmetic> <seconds>`** - Summons a cosmetic with a specified timeout.
 

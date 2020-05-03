@@ -41,3 +41,25 @@
 #### _Note: "selected" NPCs refers to NPCs selected with the Citizens `/npc sel` command._
 
 
+<br></br>
+### Alias commands: 
+
+**`pets`** - Shortcut for `/uc menu pets`
+
+**`emotes`** - Shortcut for `/uc menu emotes`
+
+**`gadgets`** - Shortcut for `/uc menu gadgets`
+
+**`effects`** - Shortcut for `/uc menu effects`
+
+**`hats`** - Shortcut for `/uc menu hats`
+
+**`suits`** - Shortcut for `/uc menu suits`
+
+**`mounts`** - Shortcut for `/uc menu mounts`
+
+**`renamepet`** - Shortcut for `/uc menu renamepet`
+
+**`morphs`** - Shortcut for `/uc menu morphs`
+
+**`buykey`** - Shortcut for `/uc menu buykey`

@@ -1,5 +1,5 @@
 ### Command syntax:
-
+***
 < > = _field_
 
 [ ] = _optional field_
@@ -7,6 +7,7 @@
 
 <br></br>
 ### UltraCosmetics commands (`/uc` in-game):
+***
 **`help`** - Displays the help message for all ultracosmetics commands.
 
 **`clear <player> [type]`** - Clears a cosmetic type from a player.
@@ -29,6 +30,7 @@
 
 <br></br>
 ### UltraCosmeticsShowcase commands (`/ucs` in-game): 
+***
 #### _Note: the following commands depend on NPCs from the citizens plugin https://github.com/CitizensDev/Citizens2._
 **`help`** - Displays the help message for all ultracosmeticsshowcase commands.
 
@@ -43,7 +45,7 @@
 
 <br></br>
 ### Alias commands: 
-
+***
 **`pets`** - Shortcut for `/uc menu pets`
 
 **`emotes`** - Shortcut for `/uc menu emotes`

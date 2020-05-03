@@ -1,15 +1,15 @@
 ## Permissions newly added by Enocraft UltraCosmetics 
-
+***
 #### The following permission allows a player access to the `/uc demo` command:
 > **ultracosmetics.command.demo**
-
+***
 #### The following permission allows a player access to the `/uc renamepet` command:
 > **ultracosmetics.command.renamepet**
-
+***
 #### The following permission allows a player to not spawn the AFK cosmetic above their head upon going AFK:
 #### _Note: This functionality relies on the plugin EssentialsX (https://github.com/EssentialsX/Essentials)_
 > **ultracosmetics.afkoverride**
-
+***
 #### The following permissions outline access to the various alias commands:
 > **ultracosmetics.aliases.***<br></br>
 > ultracosmetics.aliases.pets<br></br>
